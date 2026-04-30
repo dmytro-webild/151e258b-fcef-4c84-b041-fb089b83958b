@@ -64,7 +64,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=1",
           imageAlt: "student campus tech digital platform",
         },
         {
@@ -72,7 +72,7 @@ export default function LandingPage() {
           imageAlt: "student campus tech digital platform",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg?_wi=1",
           imageAlt: "student campus tech digital platform",
         },
         {
@@ -126,7 +126,7 @@ export default function LandingPage() {
           title: "Secure Marketplace",
           description: "Buy and sell used items securely within your college community.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/flat-design-product-card-template_23-2149678495.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/flat-design-product-card-template_23-2149678495.jpg?_wi=1",
             imageAlt: "marketplace UI card listing",
           },
           items: [
@@ -136,7 +136,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=2",
           imageAlt: "marketplace UI card listing",
         },
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
           price: "$450",
           rating: 5,
           reviewCount: "12",
-          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg?_wi=1",
           imageAlt: "used laptop for sale",
         },
         {
@@ -291,7 +291,7 @@ export default function LandingPage() {
           quote: "I found a great tutor for my C++ class. Life saver!",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/african-woman-sitting-outdoors-park-using-laptop-computer_171337-13800.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=3",
           imageAlt: "university student portrait",
         },
         {
@@ -302,7 +302,7 @@ export default function LandingPage() {
           quote: "Sold my old camera in just two hours on this app.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-female-adult-listening-therapy-music-working-her-bachelor-paper_482257-123353.jpg",
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-product-card-template_23-2149678495.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-product-card-template_23-2149678495.jpg?_wi=2",
           imageAlt: "university student portrait",
         },
         {
@@ -324,7 +324,7 @@ export default function LandingPage() {
           quote: "The skill exchange is so intuitive. Great experience.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/smiling-confidently-pointing-own-broad-smile_1194-413860.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg?_wi=2",
           imageAlt: "university student portrait",
         },
         {
@@ -335,7 +335,7 @@ export default function LandingPage() {
           quote: "Amazing community and very reliable platform.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg?_wi=2",
           imageAlt: "university student portrait",
         },
       ]}

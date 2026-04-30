@@ -55,11 +55,11 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",          imageAlt: "student campus tech digital platform"},
+          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=1",          imageAlt: "student campus tech digital platform"},
         {
           imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",          imageAlt: "student campus tech digital platform"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg",          imageAlt: "student campus tech digital platform"},
+          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg?_wi=1",          imageAlt: "student campus tech digital platform"},
         {
           imageSrc: "http://img.b2bpic.net/free-vector/banking-app-interface-theme_23-2148589531.jpg",          imageAlt: "student campus tech digital platform"},
         {
@@ -97,7 +97,7 @@ export default function LandingPage() {
       features={[
         {
           title: "Secure Marketplace",          description: "Buy and sell used items securely within your college community.",          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",            imageAlt: "marketplace UI card listing"},
+            imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=2",            imageAlt: "marketplace UI card listing"},
           items: [
             {
               icon: Shield,
@@ -157,7 +157,7 @@ export default function LandingPage() {
       products={[
         {
           id: "p1",          brand: "Tech",          name: "Used Laptop",          price: "$450",          rating: 5,
-          reviewCount: "12",          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg",          imageAlt: "used laptop for sale"},
+          reviewCount: "12",          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg?_wi=1",          imageAlt: "used laptop for sale"},
         {
           id: "p2",          brand: "Gear",          name: "Camera Lens",          price: "$120",          rating: 4,
           reviewCount: "8",          imageSrc: "http://img.b2bpic.net/free-photo/camera-lens-binocular-canvas-shoes-sports-bottle-retro-wooden-table_1387-38.jpg",          imageAlt: "used laptop for sale"},
@@ -185,15 +185,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Sarah J.",          date: "Oct 2023",          title: "Computer Science Student",          quote: "I found a great tutor for my C++ class. Life saver!",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/african-woman-sitting-outdoors-park-using-laptop-computer_171337-13800.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg",          imageAlt: "university student portrait"},
+          id: "1",          name: "Sarah J.",          date: "Oct 2023",          title: "Computer Science Student",          quote: "I found a great tutor for my C++ class. Life saver!",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/african-woman-sitting-outdoors-park-using-laptop-computer_171337-13800.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/people-business-technology-communication_273609-6340.jpg?_wi=3",          imageAlt: "university student portrait"},
         {
           id: "2",          name: "Mark D.",          date: "Nov 2023",          title: "Arts Student",          quote: "Sold my old camera in just two hours on this app.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/young-female-adult-listening-therapy-music-working-her-bachelor-paper_482257-123353.jpg",          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-product-card-template_23-2149678495.jpg",          imageAlt: "university student portrait"},
         {
           id: "3",          name: "Emily R.",          date: "Dec 2023",          title: "Business Major",          quote: "Everything is verified, so I felt safe transacting here.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/smiling-woman-correcting-chart_23-2147707727.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-holding-papers_23-2149647836.jpg",          imageAlt: "university student portrait"},
         {
-          id: "4",          name: "David K.",          date: "Jan 2024",          title: "Engineering Student",          quote: "The skill exchange is so intuitive. Great experience.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/smiling-confidently-pointing-own-broad-smile_1194-413860.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg",          imageAlt: "university student portrait"},
+          id: "4",          name: "David K.",          date: "Jan 2024",          title: "Engineering Student",          quote: "The skill exchange is so intuitive. Great experience.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/smiling-confidently-pointing-own-broad-smile_1194-413860.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/jars-with-brushes-spatulas_23-2147802020.jpg?_wi=2",          imageAlt: "university student portrait"},
         {
-          id: "5",          name: "Jessica B.",          date: "Feb 2024",          title: "Graphic Designer",          quote: "Amazing community and very reliable platform.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg",          imageAlt: "university student portrait"},
+          id: "5",          name: "Jessica B.",          date: "Feb 2024",          title: "Graphic Designer",          quote: "Amazing community and very reliable platform.",          tag: "Verified",          avatarSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/reading-female-sitting-stairs-with-book_23-2147864197.jpg?_wi=2",          imageAlt: "university student portrait"},
       ]}
       title="Trusted by Students"
       description="See what your peers are saying about the platform."

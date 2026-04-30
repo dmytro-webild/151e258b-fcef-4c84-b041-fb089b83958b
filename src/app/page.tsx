@@ -230,7 +230,7 @@ export default function LandingPage() {
       leftLink={{
         text: "Privacy Policy",        href: "#"}}
       rightLink={{
-        text: "Founder Talha Inamdar",        href: "#"}}
+        text: "Terms of Service",        href: "#"}}
     />
   </div>
       </ReactLenis>

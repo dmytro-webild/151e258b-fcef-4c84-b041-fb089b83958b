@@ -12,7 +12,7 @@ import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
-import { Award, Briefcase, MessageCircle, Shield, ShoppingCart, Users } from "lucide-react";
+import { Award, Briefcase, MessageCircle, Shield, ShoppingCart } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -76,9 +76,6 @@ export default function LandingPage() {
       title="Building a Better Campus Ecosystem"
       metrics={[
         {
-          icon: Users,
-          label: "Verified Students",          value: "10k+"},
-        {
           icon: Briefcase,
           label: "Skills Shared",          value: "500+"},
         {
@@ -137,8 +134,6 @@ export default function LandingPage() {
       title="Growing Fast"
       tag="Milestones"
       metrics={[
-        {
-          id: "m1",          value: "12",          description: "Campuses Joined"},
         {
           id: "m2",          value: "85%",          description: "Student Satisfaction"},
         {
